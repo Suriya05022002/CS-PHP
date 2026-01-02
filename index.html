@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHP Workshop</title>
+     <link href='https://fonts.googleapis.com/css?family=Work Sans' rel='stylesheet'>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header class="header">
+        <nav class="nav container">
+            <div class="logo">Gowthamraj Network</div>
+            <ul class="nav-links">
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Master <span class="highlight">PHP Programming</span> Workshop  in Tamil</h1>
+                    <p>Join the PHP Programming workshop and gain hands-on expertise in PHP fundamentals, form handling, database management, and server-side development.</p>
+                    <button class="cta-button" onclick="openModal()">Register Now</button>
+                    <p style="margin-top: 1rem; color: #e91e63; font-weight: bold;">Limited Seats!</p>
+                    <div class="login-section">
+                        <p>Already enrolled? <a href="#login" class="login-link">Login here</a></p>
+                    </div>
+                    <div class="testimonials">
+                        <div>
+                            <div class="stars">★★★★★</div>
+                            <p>2,000+ Happy Students 😊</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-card">
+                    <h2>GR Network PHP Programming</h2>
+                    <p>For working professionals, career switchers & graduates</p>
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-top: 2rem;">
+                        <span>
+                            Attendance Options:
+                            <br>
+                            🎥 Online: Via ZOOM
+                            <br>
+                            📍 Offline: [Coimbatore]
+                        </span>
+                    </div>
+                    <div style="background: #e91e63; padding: 1rem; border-radius: 10px; margin-top: 2rem; color: white;">
+                        <p style="margin: 0; font-weight: bold;">Your Mentor</p>
+                        <p style="margin: 0; font-family: 'Work Sans'">Gowtham Raj</p>
+                        <p style="margin: 0; font-size: 0.9rem; font-family: 'Work Sans'">
+                        Gowthamraj Network India Private Limited <br>
+                            Senior Software Engineer at F5 Networks India <br>
+                            Anna University CEG Campus Alumni
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who Can Attend Section -->
+    <section class="who-can-attend">
+        <div class="container">
+            <h2 class="section-title">Who Can Attend This Workshop</h2>
+            <p class="section-subtitle">This workshop is designed for anyone curious about PHP Programming and its applications.</p>
+            <div class="audience-grid">
+                <div class="audience-card">
+                    <div class="audience-number">1</div>
+                    <h3>Working Professionals</h3>
+                    <p>From IT or Non-IT backgrounds looking to learn PHP programming for web development or career advancement</p>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-number">2</div>
+                    <h3>Career Switchers</h3>
+                    <p>People from non-tech fields who want to enter the programming world and build a career in web development</p>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-number">3</div>
+                    <h3>Freshers & Recent Graduates</h3>
+                    <p>Those who have completed degrees and want to become job-ready with practical PHP programming skills</p>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-number">4</div>
+                    <h3>Business Owners & Entrepreneurs</h3>
+                    <p>Who want to understand programming concepts and build web applications using PHP</p>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-number">5</div>
+                    <h3>College Students</h3>
+                    <p>Our programs can help you learn PHP programming, providing practical skills and a significant advantage for your career after graduation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Takeaways Section -->
+    <section id="takeaways" class="takeaways-section">
+        <h2>Key Takeaways From Our PHP Programming Workshop</h2>
+        <div class="takeaways-grid">
+            <article class="takeaway-article">
+                <div class="takeaway-icon-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="takeaway-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M16 7v6M8 7v6m-5 5h18m-9-11h6"/></svg>
+                </div>
+                <h3>Master PHP Fundamentals</h3>
+                <p>Learn PHP syntax, variables, operators, control statements, and loops to build a strong programming foundation.</p>
+            </article>
+            <article class="takeaway-article">
+                <div class="takeaway-icon-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="takeaway-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M12 8c2.2 0 4-1.8 4-4s-1.8-4-4-4-4 1.8-4 4 1.8 4 4 4z M6 20c0-3.3 6-5 6-5s6 1.7 6 5"/></svg>
+                </div>
+                <h3>Form Handling & Validation</h3>
+                <p>Understand form processing, validation techniques, and building secure forms to handle user input effectively.</p>
+            </article>
+            <article class="takeaway-article">
+                <div class="takeaway-icon-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="takeaway-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                </div>
+                <h3>Database Management</h3>
+                <p>Master MySQL connectivity, CRUD operations, joins, and building data-driven web applications with PHP.</p>
+            </article>
+            <article class="takeaway-article">
+                <div class="takeaway-icon-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="takeaway-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M10 6H5a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-5m-4 0V5a2 2 0 100 4m0 4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+                </div>
+                <h3>File & State Management</h3>
+                <p>Learn file operations, handling, sessions, cookies, and state management techniques for web applications.</p>
+            </article>
+            <article class="takeaway-article">
+                <div class="takeaway-icon-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="takeaway-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+                </div>
+                <h3>Advanced PHP Concepts</h3>
+                <p>Discover functions, arrays, strings, regular expressions, and building modular, maintainable PHP code.</p>
+            </article>
+            <article class="takeaway-article">
+                <div class="takeaway-icon-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="takeaway-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"/></svg>
+                </div>
+                <h3>Career-Ready Skills</h3>
+                <p>Build real-world PHP projects and gain the confidence to pursue web development roles in various industries.</p>
+            </article>
+        </div>
+    </section>
+     <section class="mentor-section">
+        <h2>
+            Meet Your <span class="text-pink-600">Mentor</span>
+        </h2>
+        <div class="mentor-content">
+            <img src="GR.jpg"
+                alt="Mr Gowtham Raj holding tablet wearing black shirt smiling engaging"
+                class="mentor-img"
+                onerror="this.style.display='none'"/>
+            <div class="mentor-text-wrapper">
+                <h3>Mr.Gowtham Raj</h3>
+                <p class="text-black font-semibold mb-3">Founder Chairman CEO President and Director ;<br>Gowthamraj Network India Private Limited</p>
+                <p class="mb-3 text-gray-800 leading-relaxed">
+                    Gowtham Raj Sir, an Anna University CEG Campus Alumni and Senior Software Engineer at F5 Networks India with over 7+ years of experience, is a seasoned expert in Python programming and software development. His passion for coding and teaching has helped countless students master programming concepts.
+                </p>
+                <p class="text-gray-800 leading-relaxed">
+                    In this workshop, GR will share his deep expertise and practical insights on how Python programming can open doors to exciting career opportunities in software development, automation, data science, and web development. Learn directly from a visionary leader who has empowered countless professionals to launch and accelerate their tech careers.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="secure-spot-section">
+        <div>
+            <h3>Secure Your Spot!</h3>
+            <p>Elevate your career by joining our workshop and unlock new opportunities for success in the programming world.</p>
+        </div>
+        <button class="secure-spot-button">
+            Register Now
+        </button>
+    </section>
+
+    <section class="faq-section">
+        <h2>FAQs:</h2>
+        <div class="faq-scroll">
+            <div class="faq-item mb-3">
+                <input type="checkbox" id="faq1" />
+                <label for="faq1">How can I attend this workshop? <span>+</span></label>
+                <div class="faq-content">You can attend the workshop online through the Zoom platform. The sessions are scheduled as per the mentioned timetable.</div>
+            </div>
+            <div class="faq-item mb-3">
+                <input type="checkbox" id="faq2" />
+                <label for="faq2">Do I need prior programming experience? <span>+</span></label>
+                <div class="faq-content">No prior programming experience is required. This workshop is designed for complete beginners and will teach Python from the basics.</div>
+            </div>
+            <div class="faq-item mb-3">
+                <input type="checkbox" id="faq3" />
+                <label for="faq3">What do I need to attend the workshop? <span>+</span></label>
+                <div class="faq-content">A stable internet connection, a computer or laptop, and a willingness to learn Python programming are essential.</div>
+            </div>
+            <div class="faq-item mb-3">
+                <input type="checkbox" id="faq4" />
+                <label for="faq4">I'm from a non-IT background. Can I still attend? <span>+</span></label>
+                <div class="faq-content">This workshop is designed for all backgrounds, including non-IT professionals wanting to learn programming.</div>
+            </div>
+            <div class="faq-item mb-3">
+                <input type="checkbox" id="faq5" />
+                <label for="faq5">How do I register for this workshop? <span>+</span></label>
+                <div class="faq-content">Click on the "Register Now" button above to proceed with the payment and secure your spot.</div>
+            </div>
+            <div class="faq-item mb-3">
+                <input type="checkbox" id="faq6" />
+                <label for="faq6">Will I get hands-on coding practice? <span>+</span></label>
+                <div class="faq-content">Yes, the workshop includes extensive hands-on coding exercises, projects, and assignments to reinforce your learning.</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="data-analytics-section">
+        <div class="data-analytics-content">
+            <div class="data-analytics-image-wrapper">
+                <img src="php.png"
+                    alt="Illustration of Python programming concepts and code on green background"
+                    class="data-analytics-image"
+                    onerror="this.style.display='none'" />
+            </div>
+            <div class="data-analytics-text-content">
+                <div class="data-analytics-meta">
+                    <p>⬆️ 10k+ interested</p>
+                    <span>DISCOUNT ACTIVE</span>
+                </div>
+                <p>
+                    Master the power of PHP! Elevate your programming skills with our comprehensive PHP Programming Course.
+Gain proficiency in <b>PHP fundamentals, OOP, web scraping, database management</b>
+Explore hands-on real-world projects and much more.
+                </p>
+                <div class="data-analytics-features">
+                    <div class="data-analytics-feature-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-green-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M3 10h4l3 6 4-8 3 6h4"/></svg>
+                        <span>Beginner to Advance</span>
+                    </div>
+                    <div class="data-analytics-feature-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-green-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><circle cx="12" cy="12" r="10" /></svg>
+                        <span>2 Months</span>
+                    </div>
+                </div>
+                <div class="data-analytics-certification">
+                    Certification Exam by: <br />
+                    <p>Gowthamraj Network India Private Limited</p>
+                </div>
+                <button class="data-analytics-button">
+                    Sign Up Now
+                </button>
+                <a href="#" class="data-analytics-demo-link" tabindex="0">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 inline" fill="currentColor" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
+                    Access Demo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="offline-locations-section">
+        <h3>Offline Locations</h3>
+        <div class="location-buttons-wrapper">
+            <button class="location-button bengaluru">
+                Coimbatore<svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-blue-700" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linejoin="round" stroke-linecap="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </button>
+        </div>
+    </section>
+
+    <section class="course-overview-section">
+        <h3>Course Overview</h3>
+        <div class="course-overview-content">
+            <h4>Why You Should Choose This Course:</h4>
+            <ul>
+                <li class="custom-check">2-month comprehensive course</li>
+                <li class="custom-check"><b>Doubt Buster Sessions:</b> Weekdays</li>
+                <li class="custom-check">Project Training/Internship Certificate</li>
+                <li class="custom-check">46+ hours of live sessions and online resources</li>
+                <li class="custom-check">10+ hands-on Python projects</li>
+                <li class="custom-check">24x7 Doubt Support in addition to in-class support</li>
+                <li class="custom-check">Bonus <b>Certification Questions</b> to prepare for industry certifications.</li>
+                <li class="custom-check">1:1 Career guidance and resume-building tips</li>
+            </ul>
+        </div>
+    </section>
+
+
+    <!-- Course Syllabus Section -->
+   <section class="course-content-preview-section">
+        <h3>PHP Programming Course Syllabus: Beginner to Advanced</h3>
+        <div class="course-content-box">
+            <p><strong>1. Introduction to PHP</strong></p>
+            <ul>
+                <li>PHP Intro</li>
+                <li>PHP Install</li>
+                <li>PHP Syntax</li>
+                <li>PHP Variables</li>
+                <li>PHP Echo / Print</li>
+                <li>PHP Data Types</li>
+                <li>PHP Strings</li>
+                <li>PHP Constants</li>
+                <li>PHP Operators</li>
+            </ul>
+            
+            <p><strong>2. Html Form with PHP</strong></p>
+            <ul>
+                <li>PHP Form Handling</li>
+                <li>PHP Form Validation</li>
+                <li>PHP Form Required</li>
+                <li>PHP Form URL/E-mail</li>
+                <li>PHP Form Complete</li>
+            </ul>
+            
+            <p><strong>3. Decisions and Loop</strong></p>
+            <ul>
+                <li>Making Decisions</li>
+                <li>Doing Repetitive task with looping</li>
+                <li>Mixing Decisions and looping with Html</li>
+                <li>PHP If, Else and Elseif</li>
+                <li>PHP Switch</li>
+                <li>PHP While Loops</li>
+                <li>PHP For Loops</li>
+            </ul>
+            
+            <p><strong>4. Function</strong></p>
+            <ul>
+                <li>What is a function</li>
+                <li>Define a function</li>
+                <li>Call by value and Call by reference</li>
+                <li>Recursive function</li>
+            </ul>
+            
+            <p><strong>5. String</strong></p>
+            <ul>
+                <li>Creating and accessing String</li>
+                <li>Searching & Replacing String</li>
+                <li>Formatting String</li>
+                <li>String Related Library function</li>
+            </ul>
+
+            <p><strong>6. Array</strong></p>
+            <ul>
+                <li>Anatomy of an Array</li>
+                <li>Creating index based and Associative array</li>
+                <li>Accessing array Element</li>
+                <li>Looping with associative array using each() and for each()</li>
+                <li>Looping with Index based array</li>
+                <li>Some useful Library function</li>
+            </ul>
+
+            <p><strong>7. File and Directories</strong></p>
+            <ul>
+                <li>Understanding file & directory</li>
+                <li>Opening and closing a file</li>
+                <li>Coping, renaming and deleting a file</li>
+                <li>Working with directories</li>
+                <li>Building a text editor</li>
+                <li>File Uploading & Downloading</li>
+            </ul>
+
+            <p><strong>8. State Management</strong></p>
+            <ul>
+                <li>Using query string (URL rewriting)</li>
+                <li>Using Hidden field</li>
+                <li>Using cookies</li>
+                <li>Using session</li>
+            </ul>
+
+            <p><strong>9. String Matching with Regular Expression</strong></p>
+            <ul>
+                <li>What is regular expression</li>
+                <li>Pattern matching in Php</li>
+                <li>Replacing text</li>
+                <li>Splitting a string with a Regular Expression</li>
+            </ul>
+
+            <p><strong>10. Database Connectivity with MYSQL</strong></p>
+            <ul>
+                <li>Introduction to RDBMS</li>
+                <li>Connection with MySql Database</li>
+                <li>Performing basic database operation(DML)</li>
+                <li>(Insert, Delete, Update, Select) Setting query parameter</li>
+                <li>Join (Cross joins, Inner joins, Outer Joins, Self joins)</li>
+            </ul>
+
+            <div style="background: #fff3cd; padding: 1.5rem; border-radius: 10px; margin-top: 1rem; border-left: 5px solid #ffc107;">
+                <p style="margin: 0;"><strong>💼 Prerequisites for this Course:</strong></p><br>
+                <p style="margin: 0;">Able to come to the offline classes (or) Access to Smart Phone / Computer</p><br>
+                <p style="margin: 0;">Dedication and confidence to clear any exam or Interview</p><br>
+                <p style="margin: 0;">Good Internet Speed (Wifi/3G/4G)</p><br>
+                <p style="margin: 0;">Good Quality Earphones / Speakers</p><br>
+                <p style="margin: 0;">Basic Understanding of English</p>
+            </div>
+        </div>
+    </section>
+
+   
+
+    <!-- Upcoming Batches Section -->
+    <section class="upcoming-batches-section">
+        <h3>Upcoming Batches</h3>
+        <div class="batches-grid">
+            <div class="batch-card">
+                <div class="batch-card-top">
+                    <div><strong>OFFLINE BATCH</strong></div>
+                    <div>Coimbatore Weekend Batch 11</div>
+                    <div>STARTING FROM</div>
+                    <div class="batch-date-time">
+                        <div>Jul 20, 2025</div>
+                        <div>02:00 PM IST - Sat, Sun</div>
+                    </div>
+                </div>
+                <div>
+                    <button class="batch-signup-button" onclick="openModal()">Sign Up Now</button>
+                    <div class="batch-price-info">
+                        <div class="old-price">₹1999</div>
+                        <div class="new-price">₹1499</div>
+                    </div>
+                    <div class="batch-mentor-info">MENTOR Expert PHP Developer</div>
+                </div>
+            </div>
+            <div class="batch-card">
+                <div class="batch-card-top">
+                    <div><strong>ONLINE BATCH</strong></div>
+                    <div>Via Zoom Batch 11</div>
+                    <div>STARTING FROM</div>
+                    <div class="batch-date-time">
+                        <div>Jul 13, 2025</div>
+                        <div>02:00 PM IST - Wed to Fri</div>
+                    </div>
+                </div>
+                <div>
+                    <button class="batch-signup-button" onclick="openModal()">Sign Up Now</button>
+                    <div class="batch-price-info">
+                        <div class="old-price">₹1999</div>
+                        <div class="new-price">₹1499</div>
+                    </div>
+                    <div class="batch-mentor-info">MENTOR Expert PHP Developer</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        © 2025 Gr Network. All rights reserved.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
